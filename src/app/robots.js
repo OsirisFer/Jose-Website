@@ -5,6 +5,6 @@ export default function robots() {
             allow: '/',
             disallow: '/api/',
         },
-        sitemap: 'https://psicologajosefina.page/sitemap.xml',
+        sitemap: 'https://www.psicologajosefina.page/sitemap.xml',
     };
 }

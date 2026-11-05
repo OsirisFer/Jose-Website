@@ -9,10 +9,13 @@ export default function Hero() {
                     <AnimatedLogo mode="hero" className={styles.heroLogo} hideText />
                 </div>
                 <div className={styles.textBlock}>
-                    <h1 className={styles.title}>
+                    <h1 className="sr-only">
+                        María Josefina García da Rosa Domínguez — Psicóloga en Maldonado, Punta del Este y San Carlos, Uruguay
+                    </h1>
+                    <h2 className={styles.title}>
                         Un espacio seguro{' '}
                         <span className={styles.highlight}>para ti</span>
-                    </h1>
+                    </h2>
                     <p className={styles.subtitle}>Psicología Clínica Integral</p>
                     <div className={styles.actions}>
                         <a href="#book" className="btn-primary">Reservar turno</a>
