@@ -80,7 +80,7 @@ async function main() {
         Psicología Clínica Integral
       </text>
       <text x="600" y="452" font-family="Arial, sans-serif" font-size="25" fill="${LOGO_GRAY}" letter-spacing="0.5">
-        Maldonado · Punta del Este · San Carlos
+        Maldonado · San Carlos
       </text>
     </svg>
   `;

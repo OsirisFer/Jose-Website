@@ -15,6 +15,8 @@ export default function Profile() {
                             <br />
                             Mi trabajo se centra en acompañar procesos de autoconocimiento, gestión emocional y búsqueda de bienestar.
                             <br />
+                            Atiendo de forma presencial en Maldonado y San Carlos, y también en modalidad online.
+                            <br />
                             Creo que la terapia es un proceso colaborativo. Juntos, trabajamos para descubrir los patrones que ya no te sirven y construir nuevos caminos hacia una vida más auténtica y plena.
                         </p>
                         <div className={styles.credentials}>

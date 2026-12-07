@@ -23,12 +23,12 @@ export const metadata = {
   verification: {
     google: 'lQYjnClZB5qJVt-DT3QsJ7bYoYpMsKQkTPZ4c6HdUno',
   },
-  title: "Psicóloga Josefina García da Rosa | Maldonado, Punta del Este y San Carlos",
-  description: "Psicóloga clínica en Maldonado, Punta del Este y San Carlos. Atención individual presencial y online. Primera entrevista sin compromiso. Agendá tu turno.",
-  keywords: "psicóloga Maldonado, psicóloga Punta del Este, psicóloga San Carlos, psicología clínica, terapia individual, salud mental Uruguay, Josefina García da Rosa",
+  title: "Psicóloga Josefina García da Rosa | Maldonado y San Carlos",
+  description: "Psicóloga clínica en Maldonado y San Carlos. Atención individual presencial y online. Primera entrevista sin compromiso. Agendá tu turno.",
+  keywords: "psicóloga Maldonado, psicóloga San Carlos, psicología clínica, terapia individual, salud mental Uruguay, Josefina García da Rosa",
   openGraph: {
-    title: "Psicóloga Josefina García da Rosa | Maldonado, Punta del Este y San Carlos",
-    description: "Psicóloga clínica en Maldonado, Punta del Este y San Carlos. Atención individual presencial y online.",
+    title: "Psicóloga Josefina García da Rosa | Maldonado y San Carlos",
+    description: "Psicóloga clínica en Maldonado y San Carlos. Atención individual presencial y online.",
     url: "https://www.psicologajosefina.page",
     siteName: "Psicóloga Josefina García da Rosa",
     locale: "es_UY",
@@ -38,7 +38,7 @@ export const metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Psicóloga Josefina García da Rosa — Psicología Clínica Integral en Maldonado, Punta del Este y San Carlos",
+        alt: "Psicóloga Josefina García da Rosa — Psicología Clínica Integral en Maldonado y San Carlos",
       },
     ],
   },
@@ -50,7 +50,7 @@ const jsonLd = {
   name: 'María Josefina García da Rosa Domínguez',
   alternateName: 'Josefina García da Rosa',
   jobTitle: 'Psicóloga Clínica',
-  description: "Psicóloga clínica en Maldonado, Punta del Este y San Carlos. Atención individual presencial y online.",
+  description: "Psicóloga clínica en Maldonado y San Carlos. Atención individual presencial y online.",
   url: 'https://www.psicologajosefina.page',
   image: 'https://www.psicologajosefina.page/og-image.png',
   telephone: '+59898076531',
@@ -64,7 +64,6 @@ const jsonLd = {
   areaServed: [
     { '@type': 'City', name: 'Maldonado' },
     { '@type': 'City', name: 'San Carlos' },
-    { '@type': 'City', name: 'Punta del Este' },
   ],
   alumniOf: [
     {
